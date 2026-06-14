@@ -1,74 +1,79 @@
-# SEO Rank Tracker
+<div align="center">
 
-**SEO Rank Tracker** is an AI-powered SEO analyzer built with React, Vite, and Tailwind CSS. It provides instant SEO audits, performance scores, keyword analysis, and actionable recommendations for any website.
+# 🔍 SEO Rank Tracker
 
-## Features
+**An AI-powered SEO analyzer built with React, Vite, and Tailwind CSS.**
 
-- **Instant SEO Audits:** Get comprehensive insights into your website's SEO performance.
-- **Performance Scores:** Analyze page speed and Core Web Vitals.
-- **Keyword Analysis:** Discover and optimize for relevant keywords.
-- **Actionable Recommendations:** Receive step-by-step guidance to improve your rankings.
-- **AI-Powered Insights:** Leverage AI to analyze content quality and structure.
+Get instant SEO audits, performance scores, keyword analysis, and actionable recommendations for any website.
 
-## Tech Stack
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-brightgreen?style=for-the-badge)](https://seo-rank-tracker-client-ten.vercel.app)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-blue?style=for-the-badge&logo=github)](https://github.com/saikumar-22-2003/FullStack-AI-SEO-Rank-Tracker)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
-- **Frontend:** React 19, React Router, Tailwind CSS 4
-- **Icons:** Lucide React, React Simple Icons
-- **Build Tool:** Vite
-- **Language:** TypeScript
+</div>
 
-## Getting Started
+---
 
-### Prerequisites
+## ✨ Features
 
-- Node.js (v18 or higher recommended)
-- npm or yarn
+- ⚡ Instant SEO audits for any website
+- 📊 Performance scores including Core Web Vitals
+- 🔑 Keyword analysis and optimization tips
+- ✅ Actionable, step-by-step recommendations
+- 🤖 AI-powered content quality insights
 
-### Installation
+---
 
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/GreatStackDev/seo-rank-tracker.git
-    ```
-2. Navigate to the project directory:
-    ```bash
-    cd seo-rank-tracker
-    ```
-3. Install dependencies:
-    ```bash
-    npm install
-    ```
+## 🛠️ Tech Stack
 
-### Running the Development Server
+React 19 · React Router · TypeScript · Vite · Tailwind CSS 4 · Lucide React
 
-Start the Vite development server:
+---
+
+## 🚀 Getting Started
 
 ```bash
+git clone https://github.com/saikumar-22-2003/FullStack-AI-SEO-Rank-Tracker.git
+cd FullStack-AI-SEO-Rank-Tracker
+npm install
 npm run dev
 ```
 
-### Building for Production
+App runs at `http://localhost:5173`
 
-Create a production build:
+### Scripts
 
-```bash
-npm run build
-```
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Production build |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
 
-To preview the production build locally:
+---
 
-```bash
-npm run preview
-```
+## 🤝 Contributing
 
-## Contributing
+Contributions are welcome! See [CONTRIBUTING.md](docs/CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md).
 
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for more details.
+Commit format: `feat:`, `fix:`, `docs:`, `refactor:`, `chore:` — see [Conventional Commits](https://www.conventionalcommits.org/).
 
-## Code of Conduct
+---
 
-Please read our [Code of Conduct](CODE_OF_CONDUCT.md) before participating in our community.
+## 📄 License
 
-## License
+Licensed under the [MIT License](LICENSE).
 
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+---
+
+## 👨‍💻 Author
+
+**Saikumar** — [@saikumar-22-2003](https://github.com/saikumar-22-2003)
+
+---
+
+<div align="center">
+
+⭐ If you found this project helpful, please give it a star on GitHub! ⭐
+
+</div>

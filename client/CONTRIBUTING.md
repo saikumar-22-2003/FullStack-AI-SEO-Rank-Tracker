@@ -4,7 +4,7 @@ First off, thank you for considering contributing to SEO Rank Tracker! It's peop
 
 ## Where do I go from here?
 
-If you've noticed a bug or have a feature request, make sure to check our [Issues](https://github.com/GreatStackDev/seo-rank-tracker/issues) page to see if someone else has already created a ticket. If not, go ahead and [make one](https://github.com/GreatStackDev/seo-rank-tracker/issues/new)!
+If you've noticed a bug or have a feature request, make sure to check our [Issues](https://github.com/saikumar-22-2003/FullStack-AI-SEO-Rank-Tracker/issues) page to see if someone else has already created a ticket. If not, go ahead and [make one](https://github.com/saikumar-22-2003/FullStack-AI-SEO-Rank-Tracker/issues/new)!
 
 ## Fork & create a branch
 
